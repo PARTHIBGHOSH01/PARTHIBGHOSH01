@@ -38,7 +38,7 @@ I'm Parthib Ghosh, a BCA student and full-stack developer with experience in MER
 
 ## Digital footprint
 
-<img src="assets/footprint.svg" width="100%" alt="GitHub public statistics and animated contribution snake, refreshed daily" />
+<img src="assets/digital-footprint.svg" width="100%" alt="GitHub public statistics and animated contribution snake" />
 
 [View contribution history](https://github.com/PARTHIBGHOSH01#js-contribution-activity) · [Profile activity workflow](https://github.com/PARTHIBGHOSH01/PARTHIBGHOSH01/actions)
 

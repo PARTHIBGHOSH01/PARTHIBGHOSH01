@@ -113,4 +113,4 @@ def render(user):
 
 if __name__ == "__main__":
     svg = render(github_data())
-    pathlib.Path("assets/footprint.svg").write_text(svg, encoding="utf-8")
+    pathlib.Path("assets/digital-footprint.svg").write_text(svg, encoding="utf-8")
