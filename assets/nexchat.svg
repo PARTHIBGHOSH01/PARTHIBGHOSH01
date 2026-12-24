@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="t d"><title id="t">nexchat — Designed to connect.</title><desc id="d">Real-time messaging with people and communities.; conceptual monochrome product illustration, not an actual screenshot.</desc><rect width="1000" height="320" rx="16" fill="#111111"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<path d="M36 48H964" stroke="#444"/>
+<text x="36" y="33" font-size="15" letter-spacing="3" fill="#b9b9b5">SELECTED WORK</text>
+<path d="M933 28h22v22M955 28l-23 23" stroke="#ddd" stroke-width="2" fill="none"/>
+<text x="39" y="117" font-size="66" font-weight="700" letter-spacing="-2" fill="#f5f5f0">nexchat.</text>
+<text x="42" y="158" font-size="25" fill="#ddd">Designed to connect.</text>
+<text x="42" y="191" font-size="17" fill="#a9a9a5">Real-time messaging with people and communities.</text>
+<text x="42" y="272" font-size="16" letter-spacing=".5" fill="#c4c4bf">REACT / EXPRESS / MONGODB / SOCKET.IO</text>
+<g transform="translate(535 70)">
+<rect width="420" height="217" rx="10" fill="#1c1c1c" stroke="#777" stroke-width="1.5"/>
+<rect x="12" y="13" width="112" height="191" rx="5" fill="#252525"/>
+<text x="24" y="36" font-size="12" font-weight="700" fill="#eee">Messages</text>
+<circle cx="30" cy="61" r="8" fill="#b9b9b5"/><rect x="45" y="56" width="65" height="5" rx="2" fill="#888"/><rect x="45" y="66" width="45" height="3" rx="1.5" fill="#666"/><circle cx="30" cy="90" r="8" fill="#5e5e5c"/><rect x="45" y="85" width="59" height="5" rx="2" fill="#888"/><rect x="45" y="95" width="35" height="3" rx="1.5" fill="#666"/><circle cx="30" cy="119" r="8" fill="#5e5e5c"/><rect x="45" y="114" width="65" height="5" rx="2" fill="#888"/><rect x="45" y="124" width="45" height="3" rx="1.5" fill="#666"/><circle cx="30" cy="148" r="8" fill="#5e5e5c"/><rect x="45" y="143" width="59" height="5" rx="2" fill="#888"/><rect x="45" y="153" width="35" height="3" rx="1.5" fill="#666"/><circle cx="30" cy="177" r="8" fill="#5e5e5c"/><rect x="45" y="172" width="65" height="5" rx="2" fill="#888"/><rect x="45" y="182" width="45" height="3" rx="1.5" fill="#666"/>
+<text x="142" y="37" font-size="13" fill="#e6e6e4" font-weight="700">Conversation</text><path d="M141 48H405" stroke="#454545"/>
+<rect x="142" y="69" width="150" height="27" rx="8" fill="#303030"/><rect x="156" y="79" width="92" height="4" rx="2" fill="#aaa"/>
+<rect x="251" y="106" width="151" height="27" rx="8" fill="#deded8"/><rect x="266" y="116" width="97" height="4" rx="2" fill="#777"/>
+<rect x="142" y="143" width="114" height="25" rx="8" fill="#303030"/><rect x="156" y="153" width="68" height="4" rx="2" fill="#aaa"/>
+<rect x="142" y="182" width="260" height="21" rx="6" fill="none" stroke="#777"/><path d="M382 187L394 192L382 197Z" fill="#ddd"/>
+</g>
+</g></svg>

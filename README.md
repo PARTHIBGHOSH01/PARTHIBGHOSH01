@@ -1,104 +1,53 @@
-<!-- =======================
-   MOVING GRADIENT DIVIDER
-======================= -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="80%">
-</p>
+<div align="center">
 
-<!-- Animated Typing Title -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&color=00E5FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Parthib+Ghosh;Aspiring+Software+Developer;Future+Full-Stack+Engineer;Welcome+to+my+GitHub+Profile!" />
-</p>
+<img src="assets/monogram.svg" width="100%" alt="PG — Parthib Ghosh, independent software developer" />
 
----
+[LinkedIn](https://www.linkedin.com/in/parthib-ghosh01/) &nbsp; / &nbsp; [Email](mailto:parthibghosh5@gmail.com) &nbsp; / &nbsp; [Repositories](https://github.com/PARTHIBGHOSH01?tab=repositories)
 
-## 👨‍💻 About Me
+</div>
 
-I’m **Parthib Ghosh**, a **BCA student** and passionate **developer-in-progress**, crafting functional and modern software with clean logic and strong backend focus.
+## The individual
 
-- 🔥 Learning **Python, HTML, CSS, C++, PHP & JavaScript**
-- 🚀 Exploring **Frontend design, backend systems, AI tools & API development**
-- 🛠️ Building real-world, practical applications & Website
-- ✉️ Email: **parthibghosh5@gmail.com**
+### I build things that matter.
+
+I'm Parthib Ghosh, a BCA student and full-stack developer with experience in MERN stack development. I enjoy building thoughtful digital experiences, reliable backend systems and practical applications, and I'm exploring AI and document automation.
+
+**Based in India** · Open to software development opportunities
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="80%">
-</p>
+## Selected work
 
-## ⚙️ Tech Stack
+<a href="https://github.com/PARTHIBGHOSH01/nexchat"><img src="assets/nexchat.svg" width="100%" alt="NexChat — Designed to connect; conceptual messaging interface" /></a>
 
-### 💻 Languages & Web Tech  
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,php,html,css" />
-</p>
+**[NexChat](https://github.com/PARTHIBGHOSH01/nexchat)** — Real-time messaging with direct conversations, groups and channels. Built with React, Express, MongoDB and Socket.IO.
 
-### 🧰 Tools & Platforms  
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,linux,windows" />
-</p>
+<a href="https://github.com/PARTHIBGHOSH01/docusense"><img src="assets/docusense.svg" width="100%" alt="DocuSense — Designed to understand; conceptual invoice extraction interface" /></a>
+
+**[DocuSense](https://github.com/PARTHIBGHOSH01/docusense)** — Local-first document intelligence with OCR, rule-based extraction, validation, human review and spreadsheet export. Built with React, Python and FastAPI.
+
+*Project artwork is illustrative; visit each repository for the implementation and scope.*
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/neutral.png" width="80%">
-</p>
+## Technical toolkit
 
-## 🎯 My Current Mission
-
-> To build a powerful, professional GitHub portfolio filled with clean, functional, production-ready projects.
-
-- Creating **AI-powered mini apps**  
-- Developing **full-stack skills**  
-- Improving **Git/GitHub workflows**  
-- Building a **personal portfolio website**
+<img src="assets/toolkit.svg" width="100%" alt="Python, JavaScript, TypeScript, Java, C++, React, Node.js, Express, MongoDB, SQL, Docker and Git" />
 
 ---
 
-## 🛠️ Major Projects Coming Soon
+## Digital footprint
 
-### 🔹 **AI Career Counselor (NLP-based)**  
-### 🔹 **Real-time Chat App (MERN)**  
-### 🔹 **AI Resume Analyzer**  
-### 🔹 **PHP Blog System**  
-### 🔹 **JavaScript Projects Pack (10+ mini apps)**  
+<img src="assets/footprint.svg" width="100%" alt="GitHub public statistics and animated contribution snake, refreshed daily" />
+
+[View contribution history](https://github.com/PARTHIBGHOSH01#js-contribution-activity) · [Profile activity workflow](https://github.com/PARTHIBGHOSH01/PARTHIBGHOSH01/actions)
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/wave.png" width="80%">
-</p>
+## Let's build something.
 
-## 📊 GitHub Analytics
+I’m interested in full-stack engineering, intelligent applications and opportunities to make useful software with a great team.
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PARTHIBGHOSH01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://streak-stats.demolab.com?user=PARTHIBGHOSH01&theme=tokyonight&hide_border=true" />
-</p>
+[**Connect on LinkedIn**](https://www.linkedin.com/in/parthib-ghosh01/) &nbsp; / &nbsp; [**Send an email**](mailto:parthibghosh5@gmail.com)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARTHIBGHOSH01&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🐍 GitHub Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PARTHIBGHOSH01/PARTHIBGHOSH01/output/github-contribution-grid-snake.svg">
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="mailto:parthibghosh5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-00A8FF?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
-
----
-
-<h3 align="center">⭐ If you like my work, consider starring my repositories!</h3>
+<img src="assets/signature.svg" width="100%" alt="PG — Built with code" />
