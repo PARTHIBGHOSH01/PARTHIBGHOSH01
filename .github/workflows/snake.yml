@@ -1,25 +1,39 @@
-name: Generate Snake
+name: Refresh profile footprint
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/snake.yml'
+      - 'scripts/generate_footprint.py'
   schedule:
-    - cron: "0 0 * * *"
+    - cron: '19 0 * * *'
   workflow_dispatch:
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: PARTHIBGHOSH01
-          outputs: |
-            dist/github-contribution-grid-snake.svg
+permissions:
+  contents: write
 
-      - name: Push Snake to output branch
-        uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
+concurrency:
+  group: profile-footprint
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate statistics and contribution snake
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_footprint.py
+      - name: Publish refreshed footprint
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/footprint.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Refresh GitHub contribution footprint"
+          git push origin HEAD:main
